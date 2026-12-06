@@ -5,8 +5,18 @@ body {
 }
 
 h1 {
+    color: lightskyblue;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.desc {
     color: royalblue;
     font-size: 25px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 p {
@@ -15,11 +25,7 @@ p {
     font-weight: 540;
 }
 
-.desc {
-    color: lightskyblue;
-    font-size: 18px;
-    font-weight: 600;
-}
+
 
 .videos {
     display:flex;
