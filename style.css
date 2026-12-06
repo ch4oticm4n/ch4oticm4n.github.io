@@ -5,9 +5,10 @@ body {
 }
 
 h1 {
-    color:crimson
+    color:crimson;
 }
 
 p {
-    color:brown
+    color:brown;
+    font-size: 24px;
 }
