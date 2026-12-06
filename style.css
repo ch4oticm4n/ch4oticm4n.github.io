@@ -8,7 +8,7 @@ body {
     color: lightsteelblue;
     font-size: 15px;
     font-weight: 540;
-    margin: 0 auto;
+    margin: 24px auto;
     text-align: center;
 }
 
@@ -16,14 +16,14 @@ h1 {
     color: royalblue;
     font-size: 22px;
     font-weight: 600;
-    margin: 0 auto;
+    margin: 24px auto;
     text-align: center;
 }
 
 .pastcreations {
     color: dodgerblue;
     font-size: 18px;
-    margin: 0 auto;
+    margin: 24px auto;
     text-align: center;
     font-weight: 540;
 }
