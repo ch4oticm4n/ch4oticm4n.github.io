@@ -23,11 +23,13 @@ p {
     background-color: #1c1c1c;
     border: 2px solid crimson;
     border-radius: 10px;
+
 }
 
 .videos video {
     width:800px;
     max-width: 100%;
-    border: 2px solid crimson;
+    border: 2px solid grey;
     border-radius: 5px;
+
 }
