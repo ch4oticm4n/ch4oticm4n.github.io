@@ -4,17 +4,18 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif
 }
 
-h1 {
-    color: lightskyblue;
-    font-size: 18px;
-    font-weight: 600;
+.userdata {
+    color: lightsteelblue;
+    font-size: 15px;
+    font-weight: 540;
     margin: 0 auto;
     text-align: center;
 }
 
-.desc {
-    color: royalblue;
-    font-size: 25px;
+h1 {
+    color: lightskyblue;
+    font-size: 22px;
+    font-weight: 600;
     margin: 0 auto;
     text-align: center;
 }
