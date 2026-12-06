@@ -6,10 +6,11 @@ body {
 
 h1 {
     color:crimson;
+    font-size: 100px;
 }
 
 p {
     color:brown;
-    font-size: 24px;
-    font-weight: 650;
+    font-size: 34px;
+    font-weight: 600;
 }
