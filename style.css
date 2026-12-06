@@ -6,11 +6,23 @@ body {
 
 h1 {
     color:crimson;
-    font-size: 100px;
+    font-size: 80px;
 }
 
 p {
     color:brown;
-    font-size: 34px;
+    font-size: 50px;
     font-weight: 600;
+}
+
+.videos {
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.videos video {
+    width:800px;
+    max-width: 100%;
 }
