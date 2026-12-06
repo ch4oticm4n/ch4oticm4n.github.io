@@ -1,9 +1,9 @@
 const videoFiles = {
   "gojodomain": "Gojo's Domain Expansion from Jujutsu Kaisen.",
   "sandevistan": "Sandevistan effect from Cyberpunk Edgerunners.",
-  // "boid": "Boids, a simulation of a school of fish.",
-  // "3dui": "Smooth 3D UI.",
-  // "bloodsplatter": "Blood Splatter effect that sticks on surfaces."
+  "boid": "Boids, a simulation of a school of fish.",
+  "3dui": "Smooth 3D UI.",
+  "bloodsplatter": "Blood Splatter effect that sticks on surfaces."
 };
 
 const mastercontainer = document.getElementById("videos");
