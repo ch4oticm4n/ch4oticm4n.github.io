@@ -17,16 +17,17 @@ body {
 }
 
 h1 {
-    color: royalblue;
+    color: dodgerblue;
     font-size: 22px;
     font-weight: 600;
-    margin: 0 auto;
+    margin: 24 auto;
     text-align: center;
     -webkit-text-stroke: 1px midnightblue;
 }
 
 .pastcreations {
-    color: dodgerblue;
+    color: royalblue;
+    -webkit-text-stroke: 1px midnightblue;
     font-size: 18px;
     margin: 0 auto;
     text-align: center;
@@ -35,9 +36,9 @@ h1 {
 
 .systems {
 	width: fit-content;
-	color: dodgerblue;
+	color: royalblue;
 	font-size: 18px;
-	margin: 0 auto 24px;
+	margin: 3 auto;
 	text-align: left;
 }
 
@@ -55,7 +56,7 @@ p {
     justify-content: space-evenly;
     flex-wrap: wrap;
     gap: 20px;
-    opacity: 0.95;
+    opacity: 0.5;
     background-color: #1c1c1c;
     border: 6px solid black;
     border-radius: 10px;
