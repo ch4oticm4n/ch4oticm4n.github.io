@@ -1,6 +1,6 @@
 body {
     background-color: #111;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("hexagon.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url("hexagon.png");
     background-size: cover;
     background-position: center;
 
