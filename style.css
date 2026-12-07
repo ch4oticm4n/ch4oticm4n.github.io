@@ -1,6 +1,6 @@
 body {
     background-color: #111;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url("hexagon.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url("hexagon1.png");
     background-size: cover;
     background-position: center;
 
@@ -66,6 +66,6 @@ p {
 .videos video {
     width:500px;
     max-width: 100%;
-    box-shadow: 10px 10px 5px rgba(0,0,0,0.25);
+    box-shadow: 10px 10px 5px rgba(0,0,0,0.35);
 
 }
