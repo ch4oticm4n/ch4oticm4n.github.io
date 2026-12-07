@@ -20,16 +20,15 @@ h1 {
     color: dodgerblue;
     font-size: 25px;
     font-weight: 600;
-    margin: 24 auto;
+    margin: 24px auto;
     text-align: center;
     -webkit-text-stroke: 1px midnightblue;
 }
 
 .pastcreations {
     color: royalblue;
-    -webkit-text-stroke: 1px midnightblue;
     font-size: 21px;
-    margin: 0 auto;
+    margin: 30px auto;
     text-align: center;
     font-weight: 540;
 }
@@ -38,9 +37,8 @@ h1 {
 	width: fit-content;
 	color: royalblue;
 	font-size: 21px;
-	margin: 3px auto;
+	margin: 14px auto;
 	text-align: left;
-	-webkit-text-stroke: 1px midnightblue;
 }
 
 p {
