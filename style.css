@@ -41,6 +41,10 @@ h1 {
 	text-align: left;
 }
 
+.systems system {
+    margin: 3px auto;
+}
+
 p {
     color: lightskyblue;
     font-size: 18px;
