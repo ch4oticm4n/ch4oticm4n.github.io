@@ -1,5 +1,8 @@
 body {
     background-color: #111;
+    background-image: url("hexagon.png");
+    background-size: cover;
+    background-position: center;
     color:white;
     font-family: Verdana, Geneva, Tahoma, sans-serif
 }
@@ -50,6 +53,7 @@ p {
     justify-content: space-evenly;
     flex-wrap: wrap;
     gap: 20px;
+    opacity: 0.5;
     background-color: #1c1c1c;
     border: 6px solid black;
     border-radius: 10px;
