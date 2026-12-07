@@ -28,7 +28,7 @@ h1 {
 .pastcreations {
     color: royalblue;
     font-size: 21px;
-    margin: 30px auto;
+    margin: 30px auto 0;
     text-align: center;
     font-weight: 540;
 }
