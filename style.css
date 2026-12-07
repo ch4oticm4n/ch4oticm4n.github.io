@@ -57,9 +57,10 @@ p {
 }
 
 .videos video {
-    width:800px;
+    width:500px;
     max-width: 100%;
     border: 2px solid grey;
     border-radius: 5px;
+    box-shadow: 5px 5px 1 rgba(0,0,0,0.1);
 
 }
